@@ -10,6 +10,7 @@ Thoughts:
 - we are close to the point where we have the technology where we can provide the basics for everyone on earth without forcing others to pay for it
 - create a floor of basic needs
 - inequality of wealth is irrelevant to our goal (don't scare away the very people who can help)
+- focus on those who need help, not those who have more than us
 - work is something you do because you want to, not because you have to put food on the table
 - who pays for it? our generation!
 - our's will be the generation that provides this gift to humanity's decedents
