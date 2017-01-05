@@ -17,5 +17,8 @@ Thoughts:
 - focus on UBI (through legislation in rich countries and through programs like give directly for those in extreme poverty) and driving the cost of food, water, clothing, shelter, and a means for providing meaning to their lives towards zero
 - Don't discount meaning of life as a need
 - we are an umbrella organization, many people with very different political beliefs are working towards a goal they all can agree on, even if they attempt different roads towards this goal
+- https://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs
+- Avoid hiding our thoughts in journal articles on pdfs that are difficult for people on mobiles to read, make our writings accessible on all devices
+- Avoid heavy pages, text should be dominant when people are accessing our information, think about people on slow connections on a mobile in a third world country
+- Try to include early members from very different groups with very different philosophies
 
-https://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs
