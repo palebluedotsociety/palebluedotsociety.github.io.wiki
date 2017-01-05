@@ -29,5 +29,5 @@ Thoughts:
 - What about clothing and shelter?
 
 Website
- - Futura - Title and captions
- - Georgia - Text
+ - Futura (Futura-CondensedMedium or Futura-Medium - Title and captions
+ - Georgia or Hoefler Text - Text
