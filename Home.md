@@ -1,0 +1,20 @@
+Motivation:
+- Embarassment and shame: Many of us have so much while so many more people are starving or suffering because of war
+
+Goal:
+- Nobody is lacking for their basic needs: 
+- Accelerate the progress towards a post-scarcity society where 
+- Most of the pieces are in place. Let's define the goal and then finish it off the remaining pieces.
+
+Thoughts:
+- we are close to the point where we have the technology where we can provide the basics for everyone on earth without forcing others to pay for it
+- create a floor of basic needs
+- inequality of wealth is irrelavent to our goal (don't scare away the very people who can help)
+- work is something you do because you want to, not because you have to put food on the table
+- who pays for it? our generation
+- our's will be the generation that provides this gift to humanty's descendents
+- we can be proud of humanity rather than embarrased
+- focus on UBI (through legislation in rich countries and through programs like give directly for those in extreme poverty) and driving the cost of food, water, clothing, shelter, and a means for providing meaning to their lives towards zero
+- we are an umbrella organization, many people with very different political beliefs are working towards a goal they all can agree on, even if they attempt different roads towards this goal
+
+https://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs
