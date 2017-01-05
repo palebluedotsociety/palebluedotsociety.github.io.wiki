@@ -2,8 +2,8 @@ Motivation:
 - Embarassment and shame: Many of us have so much while so many more people are starving or suffering because of war
 
 Goal:
-- Nobody is lacking for their basic needs: 
-- Accelerate the progress towards a post-scarcity society where 
+- Nobody is lacking for their basic needs: food, water, clothing, shelter
+- Accelerate the progress towards a post-scarcity society 
 - Most of the pieces are in place. Let's define the goal and then finish it off the remaining pieces.
 
 Thoughts:
@@ -15,6 +15,7 @@ Thoughts:
 - our's will be the generation that provides this gift to humanty's descendents
 - we can be proud of humanity rather than embarrased
 - focus on UBI (through legislation in rich countries and through programs like give directly for those in extreme poverty) and driving the cost of food, water, clothing, shelter, and a means for providing meaning to their lives towards zero
+- Don't discount meaning of life as a need
 - we are an umbrella organization, many people with very different political beliefs are working towards a goal they all can agree on, even if they attempt different roads towards this goal
 
 https://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs
