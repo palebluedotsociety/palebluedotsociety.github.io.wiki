@@ -2,7 +2,7 @@ Motivation:
 - Embarrassment and shame: Many of us have so much while so many more people are starving or suffering because of war
 
 Goal:
-- Nobody is lacking for their basic needs: food, water, clothing, shelter
+- Nobody is lacking for their basic needs: food, water, clothing, shelter, safety
 - Accelerate the progress towards a post-scarcity society 
 - Most of the pieces are in place. Let's define the goal and then finish it off the remaining pieces.
 
