@@ -21,4 +21,8 @@ Thoughts:
 - Avoid hiding our thoughts in journal articles on pdfs that are difficult for people on mobiles to read, make our writings accessible on all devices
 - Avoid heavy pages, text should be dominant when people are accessing our information, think about people on slow connections on a mobile in a third world country
 - Try to include early members from very different groups with very different philosophies
-
+- Need economists to help understand what will happen as prices for basics start heading towards zero, what unintended consequences will be have if we fix one problem while causing other problems
+- Need engineers and agriculturalists to understand how to drive cost of food towards zero
+- I what to better understand the cost of water. I seems like it's essentially zero for basic needs in a lot of the world. Is it really this cheap or are there hidden costs? A gallon of water for drinking and food and a gallon of water for sanitation *they* say. That's the minimum for a healthy life, how to life improve as we keep on adding more water and at what point does the marginal improvement flatten off?
+- How might the production of food be related to our "cheap" water?
+- What about clothing and shelter?
