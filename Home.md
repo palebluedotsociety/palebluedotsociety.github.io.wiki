@@ -1,3 +1,7 @@
+Further investigation for basic needs:
+ - Water
+
+
 Motivation:
 - Embarrassment and shame: Many of us have so much while so many more people are starving or suffering because of war
 
