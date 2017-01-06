@@ -2,7 +2,6 @@ Motivation:
 - Embarrassment and shame: Many of us have so much while so many more people are starving or suffering because of war
 
 Goal:
-- Nobody is lacking for their basic needs: food, water, clothing, shelter, safety
 - Accelerate the progress towards a post-scarcity society 
 - Most of the pieces are in place. Let's define the goal and then finish it off the remaining pieces.
 
@@ -27,7 +26,3 @@ Thoughts:
 - I what to better understand the cost of water. I seems like it's essentially zero for basic needs in a lot of the world. Is it really this cheap or are there hidden costs? A gallon of water for drinking and food and a gallon of water for sanitation *they* say. That's the minimum for a healthy life, how to life improve as we keep on adding more water and at what point does the marginal improvement flatten off?
 - How might the production of food be related to our "cheap" water?
 - What about clothing and shelter?
-
-Website
- - Futura (Futura-CondensedMedium or Futura-Medium - Title and captions
- - Georgia or Hoefler Text - Text
